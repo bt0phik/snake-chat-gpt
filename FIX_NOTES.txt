@@ -1,0 +1,11 @@
+Snake World - inventory apple growth fix
+
+Survival mode:
+- Using a red or golden apple from an inventory slot immediately appends one connected segment to the snake.
+- The apple is consumed from the selected inventory slot and restores hunger/energy as before.
+- Picking up an apple in the world does not grow the snake; growth happens only through the inventory Use/Eat action.
+- Other food items do not grow the snake.
+- The new segment is added to the saved snake segment list, so it is included in normal survival saves.
+
+Build note:
+- Source code was updated. An APK was not built or runtime-tested in this environment because the project has no Gradle wrapper and no installed Gradle distribution or Android SDK.
